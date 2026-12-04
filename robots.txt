@@ -1,0 +1,5 @@
+# The public static portfolio is crawlable; the sitemap points to its canonical URL.
+User-agent: *
+Allow: /
+
+Sitemap: https://md-sh0han.github.io/PORTFOLIO/sitemap.xml
